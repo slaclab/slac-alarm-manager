@@ -22,7 +22,7 @@ jobs:
       contents: read
       pages: write
       id-token: write
-    uses: slaclab/swapps-ci-helpers/.github/workflows/docs.yml@afaac9fd67e0b31c887a48c19d9a6b219ea72a8f
+    uses: slaclab/swapps-ci-helpers/.github/workflows/docs.yml@9981c0e24b671a3e3e013a9245454bf8b8f91168
     with:
       docs-group: "docs"
       docs-tool: "mkdocs"
